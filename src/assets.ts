@@ -4010,6 +4010,18 @@ export const assets: AssetDataBase[] = [
          },
          {
            ...assetProto,
+           symbol: "USAT",
+           name: "Tether America USD",
+           decimals: 6,
+           nativeChainId: 1,
+           exchange: true,
+           isStable: true,
+           addresses: {
+             1: "0x07041776f5007ACa2A54844F50503a18A72A8b68"
+           }
+         },
+         {
+           ...assetProto,
            symbol: "USDat",
            name: "Saturn USDat",
            decimals: 6,
@@ -4276,6 +4288,17 @@ export const assets: AssetDataBase[] = [
            exchange: true,
            addresses: {
              1: "0x45804880De22913dAFE09f4980848ECE6EcbAf78"
+           }
+         },
+         {
+           ...assetProto,
+           symbol: "PAXGy",
+           name: "PAXGy",
+           decimals: 18,
+           nativeChainId: 1,
+           exchange: true,
+           addresses: {
+             1: "0x6c6494Fd9962eB98B94ffA48F6679058F820700e"
            }
          },
          {
